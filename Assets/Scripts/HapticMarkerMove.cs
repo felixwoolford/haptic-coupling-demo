@@ -42,7 +42,7 @@ public class HapticMarkerMove: MonoBehaviour
         }
     }
 
-    public void SwitchGhost(bool toJoint)
+    public void SwitchTarget(bool toJoint)
     {
         targetCollider = (toJoint) ? JointCollider : PlayerCollider;
         transitioning = true;

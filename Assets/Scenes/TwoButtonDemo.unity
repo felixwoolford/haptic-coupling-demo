@@ -865,8 +865,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   P1Collider: {fileID: 602574198}
   P2Collider: {fileID: 1513181982}
-  P1Ghost: {fileID: 857998850}
-  P2Ghost: {fileID: 1978417971}
+  P1Anchor: {fileID: 857998850}
+  P2Anchor: {fileID: 1978417971}
   StartSphere1: {fileID: 1970262482}
   StartSphere2: {fileID: 165041997}
   Button1: {fileID: 979803155}

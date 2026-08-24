@@ -34,7 +34,6 @@ public class ButtonControl: MonoBehaviour
     private Vector3 OptimalTarget;
 
     float ButtonForce = 0.5f;
-    //float ButtonForce = 0.16f;
     float MaxV = 0.01f;
     float MaxDownV = 0.002f;
 

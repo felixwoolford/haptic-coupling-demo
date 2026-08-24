@@ -7,8 +7,8 @@ public class TrialDemo : MonoBehaviour
 {
     public GameObject P1Collider;
     public GameObject P2Collider;
-    public GameObject P1Ghost;
-    public GameObject P2Ghost;
+    public GameObject P1Anchor;
+    public GameObject P2Anchor;
 
     public GameObject StartSphere1;
     public GameObject StartSphere2;
@@ -171,13 +171,13 @@ public class TrialDemo : MonoBehaviour
         Button2.SetActive(true);
         Floor.SetActive(true);
 
-        P1Collider.GetComponentInChildren<HapticMarkerMove>().SwitchGhost(true);
-        P2Collider.GetComponentInChildren<HapticMarkerMove>().SwitchGhost(true);
+        P1Collider.GetComponentInChildren<HapticMarkerMove>().SwitchTarget(true);
+        P2Collider.GetComponentInChildren<HapticMarkerMove>().SwitchTarget(true);
 
         HP1.SpringGMag = T_SPRING;
-        HP1.SpringAnchorObj = P1Ghost;
+        HP1.SpringAnchorObj = P1Anchor;
         HP2.SpringGMag = T_SPRING;
-        HP2.SpringAnchorObj = P2Ghost;
+        HP2.SpringAnchorObj = P2Anchor;
 
         StartSphere1.SetActive(false);
         StartSphere2.SetActive(false);
